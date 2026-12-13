@@ -4,7 +4,7 @@
 
 *Making autonomous AI systems observable, governable and accountable.*
 
-[![Live demo](https://img.shields.io/badge/live%20demo-GitHub%20Pages-A78BFA)](https://YOUR-USERNAME.github.io/civic-control/)
+[![Live demo](https://img.shields.io/badge/live%20demo-GitHub%20Pages-A78BFA)](https://marianabeselga.github.io/civic-control/)
 [![License: All rights reserved](https://img.shields.io/badge/license-all%20rights%20reserved-C4B5FD)](LICENSE)
 ![React](https://img.shields.io/badge/React-19-30205B)
 ![TypeScript](https://img.shields.io/badge/TypeScript-strict-30205B)
