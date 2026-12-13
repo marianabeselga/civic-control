@@ -1,0 +1,54 @@
+CIVIC CONTROL — Agent Oversight & Accountability Platform
+Copyright (c) 2026 Mariana Beselga. All rights reserved.
+
+1. Ownership
+
+This repository and everything in it are the intellectual property of
+Mariana Beselga ("the Author"). This includes the source code, the
+documentation in /research and /documentation, the README, the accountability
+framework and its text, the interface and visual design, the screenshots and
+the name "CIVIC CONTROL" (together, "the Work").
+
+2. What you may do without asking
+
+You may:
+  (a) view the source code, documentation and hosted demonstration for
+      personal evaluation, review or academic study; and
+  (b) quote short excerpts of the documentation, with clear attribution to
+      the Author and a citation of this repository.
+
+3. What you may not do without prior written permission
+
+Unless the Author has given you written permission, you may not, in whole or
+in part:
+  (a) copy, reproduce, modify, translate or create derivative works of the
+      Work;
+  (b) distribute, publish, sublicense, sell, rent or otherwise make the Work
+      available to others;
+  (c) deploy, host, operate or use the Work, or any part of it, for any
+      commercial, governmental, institutional or organisational purpose,
+      including as the basis of a product, service, pilot or procurement;
+  (d) use the name "CIVIC CONTROL", the logo or the visual identity of the
+      Work, or present any work as endorsed by the Author.
+
+4. GitHub
+
+Viewing and forking this repository within GitHub, as allowed by GitHub's
+Terms of Service, does not grant any right beyond those in section 2.
+
+5. Licensing enquiries
+
+To request permission, a commercial licence or a collaboration, contact the
+Author through the GitHub profile that hosts this repository.
+
+6. Third-party components
+
+Third-party software used by the Work (for example React, Vite and Tailwind
+CSS) remains under its own licence. This notice does not change those
+licences.
+
+7. No warranty
+
+The Work is provided "as is", without warranty of any kind. To the extent
+permitted by law, the Author is not liable for any claim, damage or other
+liability arising from the Work or its use.

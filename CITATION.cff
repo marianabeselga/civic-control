@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use or refer to this project, please cite it as below."
+title: "CIVIC CONTROL: Agent Oversight & Accountability Platform"
+version: 0.1.0
+date-released: 2026-12-13
+type: software
+repository-code: "https://github.com/YOUR-USERNAME/civic-control"
+url: "https://YOUR-USERNAME.github.io/civic-control/"
+authors:
+  - family-names: Beselga
+    given-names: Mariana
+abstract: >-
+  An interactive platform and accountability framework for the oversight and
+  governance of autonomous AI agents in public-sector environments, with
+  research and design documentation.
+keywords:
+  - AI governance
+  - agentic AI
+  - human oversight
+  - accountability
+  - public sector
