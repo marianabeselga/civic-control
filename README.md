@@ -14,7 +14,7 @@
 
 CIVIC CONTROL explores how digital oversight infrastructure could help public institutions maintain meaningful human control over autonomous AI agents, and account for what those agents do. It combines an interactive operational interface with a proposed accountability framework and design documentation.
 
-**[▶ Open the live demo](https://YOUR-USERNAME.github.io/civic-control/)** · [Research & Design documentation](research/research_problem.md)
+**[▶ Open the live demo](https://marianabeselga.github.io/civic-control/)** · [Research & Design documentation](research/research_problem.md)
 
 > **Note:** All data is synthetic. No real public-sector systems or citizen records are connected. Security events are simulated. The platform does not determine legal liability.
 
