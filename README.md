@@ -45,7 +45,6 @@ CIVIC CONTROL explores how digital oversight infrastructure could help public in
 - [UX design principles](#ux-design-principles)
 - [Technology stack](#technology-stack)
 - [Running the prototype](#running-the-prototype)
-- [Publishing on GitHub Pages](#publishing-on-github-pages)
 - [Prototype limitations](#prototype-limitations)
 - [Future development](#future-development)
 - [Repository structure](#repository-structure)
@@ -160,17 +159,6 @@ Suggested walkthrough:
 5. **Accountability & Audit**: open incident INC-0412 and step through the timeline; your interventions appear in it.
 6. **Governance Policies**: compare configured rules with their enforcement and evidence.
 
-## Publishing on GitHub Pages
-
-The repository includes a workflow (`.github/workflows/deploy.yml`) that builds the app and publishes it to GitHub Pages on every push to `main`.
-
-1. Create a public repository named `civic-control` and push this project to its `main` branch.
-2. In the repository, open **Settings → Pages** and set **Source** to **GitHub Actions**.
-3. Push to `main` (or run the workflow manually from the **Actions** tab). The site appears at `https://YOUR-USERNAME.github.io/civic-control/`.
-4. Replace `YOUR-USERNAME` in the live demo link at the top of this README.
-
-The app uses hash-based navigation (for example `#oversight`), so every screen works on GitHub Pages without server configuration.
-
 ## Prototype limitations
 
 - Synthetic demonstration data only; the institution and AI provider are fictional.
@@ -244,8 +232,6 @@ The same terms are used in the application and in all documentation.
 ## Author
 
 **Mariana Beselga** — concept, research, accountability framework, product and interface design.
-
-Researcher in frontier AI governance and global affairs.
 
 ## How to cite
 
