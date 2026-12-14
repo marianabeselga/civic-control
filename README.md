@@ -237,7 +237,7 @@ The same terms are used in the application and in all documentation.
 
 If you refer to this project, please cite it as:
 
-> Beselga, M. (2026). *CIVIC CONTROL: Agent Oversight & Accountability Platform* (Version 0.1.0) [Software and documentation]. GitHub. https://github.com/YOUR-USERNAME/civic-control
+> Beselga, M. (2026). *CIVIC CONTROL: Agent Oversight & Accountability Platform* (Version 0.1.0) [Software and documentation]. GitHub. https://github.com/marianabeselga/civic-control
 
 Citation metadata is also available in [CITATION.cff](CITATION.cff), which GitHub uses for the **Cite this repository** button.
 
@@ -245,10 +245,10 @@ Citation metadata is also available in [CITATION.cff](CITATION.cff), which GitHu
 
 © 2026 Mariana Beselga. **All rights reserved.**
 
-The code, documentation, accountability framework, interface design, screenshots and the name CIVIC CONTROL are the author's intellectual property. They are published for viewing, evaluation and academic study only.
+The code, documentation, accountability framework, interface design, screenshots, and the name CIVIC CONTROL are the author's intellectual property. They are published for viewing, evaluation, and academic study only.
 
 - You may view the repository and the live demo, and quote short excerpts of the documentation with attribution and citation.
-- You may not copy, modify, redistribute, sell, deploy or use any part of this work for commercial, governmental or institutional purposes without the author's prior written permission.
+- You may not copy, modify, redistribute, sell, deploy, or use any part of this work for commercial, governmental, or institutional purposes without the author's prior written permission.
 - Licensing, pilots and collaborations: contact the author through her GitHub profile.
 
-See [LICENSE](LICENSE) for the full terms. Third-party dependencies remain under their own licences. All names, institutions, cases and records in the demonstration are fictional.
+See [LICENSE](LICENSE) for the full terms. Third-party dependencies remain under their own licenses. All names, institutions, cases and records in the demonstration are fictional.
